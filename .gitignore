@@ -1,0 +1,31 @@
+# Keil / MDK-ARM generated files
+*.uvguix.*
+*.scvd
+*.dep
+*.d
+*.o
+*.crf
+*.axf
+*.map
+*.htm
+*.lnp
+*.lst
+*.bak
+*.iex
+*.build_log.htm
+
+# Common build output folders
+Objects/
+Listings/
+Debug/
+Release/
+build/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep root-level release firmware files in the repository.
+# Do not ignore *.bin or *.hex globally unless you decide not to publish firmware artifacts.
